@@ -1,0 +1,39 @@
+import "../styles/login.scss"
+import FormGroup from '../components/FormGroup.jsx'
+import { Link } from 'react-router'
+import {  useEffect, useState } from "react"
+import { useAuth } from "../hooks/useAuth.js"
+
+const Login = () => {
+
+    const [username, setUsername] = useState("")
+    const [password, setPassword] = useState("")
+
+    const { loginHandler, user} = useAuth()
+
+
+    useEffect(() => {
+        console.log(user);
+    }, [user])
+
+    const submitHandler = async (e) => {
+        e.preventDefault();
+        await loginHandler({ username, password })
+    }
+
+    return (
+        <div className='login-page'>
+            <div className="form-container">
+                <h1>Login</h1>
+                <form onSubmit={submitHandler} >
+                    <FormGroup placeholder="Username" label="username" value={username} onChange={(e) => setUsername(e.target.value)} />
+                    <FormGroup placeholder="Password" label="password" value={password} onChange={(e) => setPassword(e.target.value)} />
+                    <button className='button'>Submit</button>
+                </form>
+                <p>Don't have an Account? <Link to={"/register"}>Register</Link> </p>
+            </div>
+        </div>
+    )
+}
+
+export default Login
