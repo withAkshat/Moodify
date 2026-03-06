@@ -1,7 +1,7 @@
 import "../styles/login.scss"
 import FormGroup from '../components/FormGroup.jsx'
 import { Link } from 'react-router'
-import {  useEffect, useState } from "react"
+import { useEffect, useState } from "react"
 import { useAuth } from "../hooks/useAuth.js"
 
 const Login = () => {
@@ -9,7 +9,7 @@ const Login = () => {
     const [username, setUsername] = useState("")
     const [password, setPassword] = useState("")
 
-    const { loginHandler, user} = useAuth()
+    const { loginHandler, user } = useAuth()
 
 
     useEffect(() => {
@@ -19,11 +19,16 @@ const Login = () => {
     const submitHandler = async (e) => {
         e.preventDefault();
         await loginHandler({ username, password })
+        navigate("/")
     }
 
     return (
         <div className='login-page'>
             <div className="form-container">
+                <div className="logo">
+                    <img src="./OIPpng.png" alt="" />
+                    <h1>Moodify</h1>
+                </div>
                 <h1>Login</h1>
                 <form onSubmit={submitHandler} >
                     <FormGroup placeholder="Username" label="username" value={username} onChange={(e) => setUsername(e.target.value)} />

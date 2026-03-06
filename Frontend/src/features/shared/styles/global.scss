@@ -1,6 +1,6 @@
 @use "./button.scss";
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -11,18 +11,22 @@ html,
 #root {
     width: 100%;
     color: whitesmoke;
-    background-color: rgb(34, 34, 34);
+    background: linear-gradient(135deg, #32393F, #54626F);
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    
-
-    h1{
-        font-size: 2.5rem;
-    }
 
 }
 
-a{
-    color: brown;
+@font-face {
+    font-family: curv;
+    src: url(./curv.ttf);
+}
+
+@font-face {
+    font-family: curv2;
+    src: url(./Moralana.otf);
+}
+
+a {
+    color: peachpuff;
     text-decoration: none;
 }
-
