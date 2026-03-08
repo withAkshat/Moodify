@@ -13,7 +13,7 @@
         width: 400px;
         background: linear-gradient(180deg, #51746D 0%, #2A3A37 100%);
         border: 1px solid rgba(255, 255, 255, 0.489);
-        box-shadow: 3px 3px 20px rgba(145, 143, 143, 0.426);
+        box-shadow: 3px 3px 20px rgba(39, 37, 37, 0.711);
         padding: 4rem 1rem;
         display: flex;
         border-radius: 1rem;
@@ -22,9 +22,9 @@
 
         h1 {
             font-size: 2rem;
-            font-weight: 500;
+            font-weight: 400;
         }
-        
+
         .logo {
             display: flex;
             justify-content: center;
@@ -35,7 +35,7 @@
                 object-fit: contain;
 
             }
-            
+
             h1 {
                 font-family: curv2;
                 font-size: 3rem;
@@ -49,6 +49,7 @@
         gap: 0.75rem;
 
         input {
+            color: whitesmoke;
             background-color: transparent;
             padding-block: 0.4rem;
             // border-radius: 0.25rem;
@@ -56,9 +57,18 @@
             border-bottom: 1px solid rgba(255, 218, 185, 0.482);
             outline: none;
 
-            &::placeholder{
+            &::placeholder {
                 color: rgb(255, 218, 185)
             }
+
+            &:focus {
+                background-color: transparent;
+            }
+
+        }
+
+        input[type="password"]::-ms-reveal {
+            filter: invert(1);
         }
     }
 

@@ -4,7 +4,8 @@ export const AuthContext = createContext();
 
 export const AuthContextProvider = ({ children }) => {
     
-    const [user, setUser] = useState([])
+
+    const [user, setUser] = useState(null)
     const [loading, setLoading] = useState(false)
 
     return(

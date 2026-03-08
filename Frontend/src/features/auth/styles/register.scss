@@ -1,32 +1,77 @@
-.register-page{
-    
+.register-page {
+
     min-height: 100vh;
-    
+
     display: flex;
     justify-content: center;
     align-items: center;
 
-    .form-container{
-        min-width:400px;
-         display: flex;
-        flex-direction: column;
-        gap: 0.75rem;
-    }
 
-    form{
+
+    .form-container {
+
+        width: 400px;
+        background: linear-gradient(180deg, #51746D 0%, #2A3A37 100%);
+        border: 1px solid rgba(255, 255, 255, 0.489);
+        box-shadow: 3px 3px 20px rgba(39, 37, 37, 0.711);
+        padding: 4rem 1rem;
         display: flex;
+        border-radius: 1rem;
         flex-direction: column;
-        gap: 0.5rem;
+        gap: 2rem;
 
-        input{
-            padding: 0.4rem;
-            border-radius: 0.25rem;
-            border: none;
-            outline: none;
+        h1 {
+            font-size: 2rem;
+            font-weight: 400;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            img {
+                width: 15%;
+                object-fit: contain;
+
+            }
+
+            h1 {
+                font-family: curv2;
+                font-size: 3rem;
+            }
         }
     }
 
-    .form-group{
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+
+        input {
+            color: whitesmoke;
+            background-color: transparent;
+            padding-block: 0.4rem;
+            // border-radius: 0.25rem;
+            border: none;
+            border-bottom: 1px solid rgba(255, 218, 185, 0.482);
+            outline: none;
+
+            &::placeholder {
+                color: rgb(255, 218, 185)
+            }
+
+            &:focus  {
+                color: white;
+            }
+        }
+
+        input[type="password"]::-ms-reveal {
+            filter: invert(1);
+        }
+    }
+
+    .form-group {
         display: flex;
         flex-direction: column;
         gap: 0.25rem;

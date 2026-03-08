@@ -1,6 +1,6 @@
 import "../styles/login.scss"
 import FormGroup from '../components/FormGroup.jsx'
-import { Link } from 'react-router'
+import { Link, useNavigate } from 'react-router'
 import { useEffect, useState } from "react"
 import { useAuth } from "../hooks/useAuth.js"
 
@@ -8,6 +8,8 @@ const Login = () => {
 
     const [username, setUsername] = useState("")
     const [password, setPassword] = useState("")
+
+    const navigate = useNavigate();
 
     const { loginHandler, user } = useAuth()
 

@@ -12,9 +12,9 @@ const Register = () => {
     const [password, setPassword] = useState("")
     const [email, setEmail] = useState("")
 
-    useEffect(()=>{
+    useEffect(() => {
         console.log(user);
-    }, [user] )
+    }, [user])
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -24,11 +24,15 @@ const Register = () => {
     return (
         <div className='register-page'>
             <div className="form-container">
+                <div className="logo">
+                    <img src="./OIPpng.png" alt="" />
+                    <h1>Moodify</h1>
+                </div>
                 <h1>Register</h1>
                 <form onSubmit={handleSubmit}>
-                    <FormGroup placeholder="Username" label="username" value={username}  onChange={ (e)=> setUsername(e.target.value)} />
-                    <FormGroup placeholder="Email" label="email" value={email} onChange={ (e)=> setEmail(e.target.value)} />
-                    <FormGroup placeholder="Password" label="password" value={password} onChange={ (e)=> setPassword(e.target.value)} />
+                    <FormGroup placeholder="Username" label="username" value={username} onChange={(e) => setUsername(e.target.value)} />
+                    <FormGroup placeholder="Email" label="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+                    <FormGroup placeholder="Password" label="password" value={password} onChange={(e) => setPassword(e.target.value)} />
                     <button className='button'>Submit</button>
                 </form>
                 <p>Already have an Account? <Link to={"/login"}>Login</Link> </p>

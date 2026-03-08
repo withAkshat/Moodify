@@ -55,7 +55,7 @@ async function loginUser(req, res) {
         {username},
         {email}
      ]
-    }).select("+password")
+    }).select("+password") 
 
     if(!user){
         res.status(400).json({
